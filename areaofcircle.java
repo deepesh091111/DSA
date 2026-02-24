@@ -1,6 +1,6 @@
 public class areaofcircle {
     import java.util.;
-    public static void main(String[] args) {
+    public stic void kn(String[] args) {
         double radius = 5.0;
 
         double area = Math.PI * Math.pow(radius, 2);
